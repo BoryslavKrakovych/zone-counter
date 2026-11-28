@@ -13,7 +13,7 @@ TRAIL_LEN = 30  # how many past box centers to draw per track
 
 
 class ZoneCounter:
-    def __init__(self, model_path="yolov8n.pt", zone=ZONE):
+    def __init__(self, model_path="yolo26n.pt", zone=ZONE):
         self.model = YOLO(model_path)
         self.zone = zone
         self.prev = {}  # track id -> was inside on previous frame

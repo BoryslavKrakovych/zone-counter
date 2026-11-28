@@ -1,6 +1,6 @@
 # zone-counter
 
-Counts people entering a zone on video. YOLOv8 for detection, ByteTrack for tracking.
+Counts people entering a zone on video. YOLO26n (Ultralytics) for detection, ByteTrack for tracking.
 
 ![demo](docs/demo.gif)
 

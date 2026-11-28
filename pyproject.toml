@@ -1,7 +1,7 @@
 [project]
 name = "zone-counter"
 version = "0.1.0"
-description = "Count people entering a zone on video (YOLOv8 + ByteTrack)"
+description = "Count people entering a zone on video (YOLO26n + ByteTrack)"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
