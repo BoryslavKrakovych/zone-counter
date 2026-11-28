@@ -4,7 +4,7 @@ Counts people entering a zone on video. YOLOv8 for detection, ByteTrack for trac
 
 ![demo](docs/demo.gif)
 
-<sub>Demo video: `people-detection.mp4` from [intel-iot-devkit/sample-videos](https://github.com/intel-iot-devkit/sample-videos), CC BY 4.0.</sub>
+<sub>Demo GIF is made from [`people-detection.mp4`](https://github.com/intel-iot-devkit/sample-videos/raw/master/people-detection.mp4) by Intel ([intel-iot-devkit/sample-videos](https://github.com/intel-iot-devkit/sample-videos)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: resized, frame rate reduced, detection overlays added.</sub>
 
 ## Run
 
