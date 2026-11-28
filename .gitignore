@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.pt
+*.mp4
+*.avi
+runs/
+.idea/
+*.part
+.ruff_cache/

@@ -1,0 +1,20 @@
+[project]
+name = "zone-counter"
+version = "0.1.0"
+description = "Count people entering a zone on video (YOLOv8 + ByteTrack)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "lap>=0.5.14",
+    "numpy",
+    "opencv-python",
+    "ultralytics",
+]
+
+[project.scripts]
+zone-counter = "zone_counter.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
